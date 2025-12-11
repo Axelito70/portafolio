@@ -1,0 +1,46 @@
+.custom-footer {
+  margin-top: 60px;
+  background: #111827; 
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer-tagline {
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+/* Redes sociales */
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.footer-social a {
+  font-size: 1.4rem;
+  color: #ffffff;
+  transition: 0.3s ease-in-out;
+}
+
+.footer-social a:hover {
+  color: #60a5fa; /* Azul claro */
+  transform: scale(1.15);
+}
+
+/* Copyright */
+.footer-copy {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}

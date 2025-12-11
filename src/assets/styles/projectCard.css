@@ -1,0 +1,34 @@
+.project-card {
+  height: 430px;      
+  display: flex;
+  flex-direction: column;
+}
+
+.project-img-wrapper {
+  height: 180px;       
+  overflow: hidden;
+  border-radius: 6px 6px 0 0;
+}
+.project-img-vertical {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  background: transparent !important;  
+  padding: 10px; 
+}
+
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;    
+  object-position: center;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 0.92rem;
+}

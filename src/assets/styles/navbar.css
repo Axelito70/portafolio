@@ -1,0 +1,79 @@
+
+.custom-navbar {
+  background: #ffffff;
+  padding: 12px 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1000;
+}
+
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0077ff;
+}
+.logo span {
+  color: #ff0066;
+}
+
+
+.nav-link {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #222 !important;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #0077ff;
+  transition: width 0.3s ease-in-out;
+}
+.nav-hover:hover::after {
+  width: 100%;
+}
+
+
+.custom-navbar.scrolled {
+  background: #ffffffee;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+
+.navbar-toggler {
+  border: none !important;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(30%) sepia(90%) saturate(200%) hue-rotate(180deg);
+}
+
+
+@media (max-width: 992px) {
+  .navbar-collapse {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  }
+
+  .nav-link {
+    padding: 10px 0;
+    font-size: 1.1rem;
+  }
+
+  .nav-hover::after {
+    display: none; /* Elimina la línea animada para móviles */
+  }
+}
